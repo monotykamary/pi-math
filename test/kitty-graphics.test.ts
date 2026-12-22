@@ -8,6 +8,7 @@ import {
 
 test("detects only terminals with known Kitty Unicode placeholder support", () => {
   assert.equal(kittyPlaceholderSupport({ TERM_PROGRAM: "ghostty" }), true);
+  assert.equal(kittyPlaceholderSupport({ TERM_PROGRAM: "rex" }), true);
   assert.equal(kittyPlaceholderSupport({ KITTY_WINDOW_ID: "1" }), true);
   assert.equal(kittyPlaceholderSupport({ TERM: "xterm-kitty" }), true);
   assert.equal(kittyPlaceholderSupport({ TERM_PROGRAM: "wezterm" }), false);

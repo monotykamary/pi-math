@@ -49,6 +49,7 @@ export function kittyPlaceholderSupport(
     environment.KITTY_WINDOW_ID ||
       termProgram === "kitty" ||
       termProgram === "ghostty" ||
+      termProgram === "rex" ||
       term.includes("xterm-kitty") ||
       term.includes("ghostty") ||
       environment.GHOSTTY_RESOURCES_DIR,
